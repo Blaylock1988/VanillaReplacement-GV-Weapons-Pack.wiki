@@ -2,3 +2,4 @@
 * Shadow alpha multiplier: appears to change the sprite's color alpha depending on if in the shade or not. Uncertain if larger number increases or decreases alpha. Leave at 1 for most situations
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
+2. Life appears to be absolute time in seconds.
