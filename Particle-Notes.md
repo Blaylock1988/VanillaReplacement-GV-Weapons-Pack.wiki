@@ -4,3 +4,4 @@
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
 2. Life appears to be absolute time in seconds.
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
+4. Shrapnel AV must have Lines.Tracer.Enable = true, and must have MaxTrajectory greater than 0.
