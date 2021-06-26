@@ -3,4 +3,5 @@
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
 2. Life appears to be absolute time in seconds.
+
 3.Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
