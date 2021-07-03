@@ -5,3 +5,6 @@
 2. Life appears to be absolute time in seconds.
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
 4. Shrapnel AV must have Lines.Tracer.Enable = true, and must have MaxTrajectory greater than 0.
+
+WeaponCore:
+* Having an AOE radius set on a anti missile lasers for some reason makes it just pass through the missiles. -pilfit
