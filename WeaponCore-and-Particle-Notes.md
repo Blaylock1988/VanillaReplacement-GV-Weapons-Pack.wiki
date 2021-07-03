@@ -1,3 +1,4 @@
+# Particles:
 1. When VolumetricLight = true
 * Shadow alpha multiplier: appears to change the sprite's color alpha depending on if in the shade or not. Uncertain if larger number increases or decreases alpha. Leave at 1 for most situations
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
@@ -6,5 +7,5 @@
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
 4. Shrapnel AV must have Lines.Tracer.Enable = true, and must have MaxTrajectory greater than 0.
 
-WeaponCore:
+# WeaponCore:
 * Having an AOE radius set on a anti missile lasers for some reason makes it just pass through the missiles. -pilfit
