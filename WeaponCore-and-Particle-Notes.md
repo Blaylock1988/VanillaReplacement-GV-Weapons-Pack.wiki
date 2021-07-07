@@ -3,6 +3,7 @@
 * Shadow alpha multiplier: Billboards with low alpha become even more transparent in the shade when light or volumetric light is enabled. Increasing this number helps make billboards more opaque in shade. A value of 5 seems to work well.
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
+* When Light or VolumetricLight are true, billboards appear substantially lighter and brighter in the sunlight.
 2. Life appears to be absolute time in seconds.
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
 4. Shrapnel AV must have Lines.Tracer.Enable = true, and must have MaxTrajectory greater than 0.
