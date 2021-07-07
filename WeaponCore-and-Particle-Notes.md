@@ -1,6 +1,6 @@
 # Particles:
 1. When VolumetricLight = true
-* Shadow alpha multiplier: appears to change the sprite's color alpha depending on if in the shade or not. Uncertain if larger number increases or decreases alpha. Leave at 1 for most situations
+* Shadow alpha multiplier: Billboards with low alpha become even more transparent in the shade when light or volumetric light is enabled. Increasing this number helps make billboards more opaque in shade. A value of 5 seems to work well.
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
 2. Life appears to be absolute time in seconds.
