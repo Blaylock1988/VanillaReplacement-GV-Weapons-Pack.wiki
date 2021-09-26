@@ -4,6 +4,7 @@
 * Ambient light factor: appears to multiply color intensity regardless if in a bright or dim area. Likely affects ambient light number of skybox.
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
 * When Light or VolumetricLight are true, billboards appear substantially lighter and brighter in the sunlight.
+* For billboards that appear to be lit in the dark `Light = false`, `VolumetricLight = false`, `Shadow alpha multiplier = 5`, and `Ambient light factor = 1` give the best effect, although they don't appear to give much bloom.
 2. Life appears to be absolute time in seconds.
 * Life is also independent of other properties, i.e. Color or ColorIntensity do not scale with Life. If you set life to 0.25, then you will not see any other property effects past 0.25.
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
