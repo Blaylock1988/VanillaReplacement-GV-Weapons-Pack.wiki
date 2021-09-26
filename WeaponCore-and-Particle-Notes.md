@@ -5,10 +5,12 @@
 * If either Shadow alpha multiplier or Ambient light factor are set to 0 then sprites will not emit any light.
 * When Light or VolumetricLight are true, billboards appear substantially lighter and brighter in the sunlight.
 2. Life appears to be absolute time in seconds.
+* Life is also independent of other properties, i.e. Color or ColorIntensity do not scale with Life. If you set life to 0.25, then you will not see any other property effects past 0.25.
 3. Explosions and Hit particles do not work with DetonateOnEnd if AreaEffect is anything but Disabled, Explosive, or Radiant
 4. Shrapnel AV must have Lines.Tracer.Enable = true, and must have MaxTrajectory greater than 0.
 5. Its better to fade out billboards using color intensity 0 rather than alpha zero
 * Alpha 0 seems to make billboards appear to shrink in radius, but color intensity fades them out  evenly.
+6. Radius must have at least 3 keys to avoid the particle reversing the radius which makes them appear to shrink instead of grow.
 
 # WeaponCore:
 * Having an AOE radius set on a anti missile lasers for some reason makes it just pass through the missiles. -pilfit
