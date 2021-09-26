@@ -12,6 +12,11 @@
 5. Its better to fade out billboards using color intensity 0 rather than alpha zero
 * Alpha 0 seems to make billboards appear to shrink in radius, but color intensity fades them out  evenly.
 6. Radius must have at least 3 keys to avoid the particle reversing the radius which makes them appear to shrink instead of grow.
+7. Rotation Reference: 
+* 0 and 3 appear to be relative to the player and rotates around the ammo's axis, and `Angle` has no affect at all. 
+* 1 and 2 appear to be relative to the world coords, and `Angle` does work in this mode
+* More research is needed, such as the muzzle particle used on the MA Slinger/Tiger weapons.
+8. Camera Bias moves the particle toward the viewer the declared number in meters.
 
 # WeaponCore:
 * Having an AOE radius set on a anti missile lasers for some reason makes it just pass through the missiles. -pilfit
