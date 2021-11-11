@@ -20,3 +20,4 @@
 
 # WeaponCore:
 * Having an AOE radius set on a anti missile lasers for some reason makes it just pass through the missiles. -pilfit
+* Vanilla replacer will only work if the mod name on the workshop starts with "WCVanilla", or local if the path contains "AppData\\Roaming\\SpaceEngineers\\Mods\\VanillaReplacement"
